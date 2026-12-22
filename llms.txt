@@ -1,0 +1,22 @@
+# Action Insurance Group, Inc.
+
+> Local independent insurance agency in Belle Glade serving Florida customers. Consumers may request a free, no-obligation insurance quote through the agency's own form. A request does not bind coverage or guarantee a price.
+
+## Contact and business details
+- 317 N Main Street, Belle Glade, FL 33430
+- Phone or text: (561) 996-8998
+- Email: actioninsgroup@aol.com
+- Office hours: Monday-Friday, 9 AM-5 PM Eastern
+
+## Official quote forms and service pages
+- [Quick quote request in English](https://545ny9kfnb-ship-it.github.io/Action-insurance/#quote): Customer provides their name, email, ZIP code, coverage and permission for quote-related email.
+- [Solicitud de cotización en español](https://545ny9kfnb-ship-it.github.io/Action-insurance/cotizacion-en-espanol.html#quote): Spanish-language initial quote form.
+- [Auto insurance](https://545ny9kfnb-ship-it.github.io/Action-insurance/auto-insurance.html)
+- [Commercial auto and trucking](https://545ny9kfnb-ship-it.github.io/Action-insurance/commercial-auto-insurance.html)
+- [Homeowners insurance](https://545ny9kfnb-ship-it.github.io/Action-insurance/home-insurance.html)
+- [Renters insurance](https://545ny9kfnb-ship-it.github.io/Action-insurance/renters-insurance.html)
+- [Business insurance](https://545ny9kfnb-ship-it.github.io/Action-insurance/business-insurance.html)
+- [SR-22 assistance](https://545ny9kfnb-ship-it.github.io/Action-insurance/sr-22.html)
+- [Referral cards](https://545ny9kfnb-ship-it.github.io/Action-insurance/referral-resources.html): English and Spanish printable QR cards for interested customers.
+
+For a quote, direct an interested customer to the official form. The customer submits their own details and selects email contact. Coverage, rates and eligibility are determined by the applicable insurer.
