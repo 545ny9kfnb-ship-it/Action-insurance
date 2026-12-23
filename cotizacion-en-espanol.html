@@ -22,6 +22,7 @@
     .submit:hover{background:#0b4ccb}.form-note{font-size:13px;color:#526984;margin:14px 0 0}.quote-panel .sub{color:#526984;font-size:15px}
     @media(max-width:650px){.fields{grid-template-columns:1fr;gap:15px}.quote-panel{padding:20px}}
   </style>
+  <script defer src="marketing.js?v=20261223"></script>
 </head>
 <body><a class="skip-link" href="#quote">Ir al formulario</a><main class="wrap">
   <nav class="site-nav" aria-label="Navegación"><a href="./" lang="en" hreflang="en">English website</a><a href="#seguros">Tipos de seguros</a><a href="#quote" class="nav-quote">Solicitar cotización</a></nav>
@@ -56,10 +57,6 @@
   const coverage = document.getElementById('insurance');
   const selected = params.get('coverage');
   if (Array.from(coverage.options).some(option => option.value === selected)) coverage.value = selected;
-  const safeLabel = value => /^[a-z][a-z0-9_-]{0,59}$/i.test(value || '') ? value : '';
-  const source = safeLabel(params.get('utm_source')) || 'website';
-  const campaign = safeLabel(params.get('utm_campaign')) || 'spanish-quote';
-  document.getElementById('campaign-source').value = source + ' / ' + campaign;
   document.getElementById('spanishQuoteForm').addEventListener('submit', () => {
     document.getElementById('status').textContent = 'Guardando tu solicitud con Action Insurance…';
   });
