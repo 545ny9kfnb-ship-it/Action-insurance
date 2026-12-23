@@ -10,8 +10,36 @@
   <link rel="stylesheet" href="services.css">
 </head>
 <body><a class="skip-link" href="#main-content">Skip to main content</a><main class="wrap" id="main-content" tabindex="-1">
-  <nav class="site-nav" aria-label="Insurance services"><a href="./">Home</a><a href="auto-insurance.html">Auto insurance</a><a href="commercial-auto-insurance.html" aria-current="page">Commercial auto</a><a href="sr-22.html">SR-22 help</a><a href="home-insurance.html">Home insurance</a><a href="renters-insurance.html">Renters insurance</a><a href="business-insurance.html">Business insurance</a><a class="nav-quote" href="./?coverage=Truck%20%2F%20Commercial%20Auto%20Insurance&amp;utm_source=website&amp;utm_campaign=commercial-auto-insurance#quote">Request a quote</a></nav>
-  <header class="hero"><div class="brand">ACTION INSURANCE &middot; BELLE GLADE, FL</div><h1>Your trucks work hard. Let’s talk coverage.</h1><p>We represent 20+ insurance companies and help Florida businesses explore truck and commercial auto options. Request a free, no-obligation quote from our Belle Glade team.</p><div class="actions"><a class="btn btn-primary" href="./?coverage=Truck%20%2F%20Commercial%20Auto%20Insurance&amp;utm_source=website&amp;utm_campaign=commercial-auto-insurance#quote">Get a free truck insurance quote</a><a class="btn btn-secondary" href="mailto:actioninsgroup@aol.com?subject=Insurance%20quote%20request">Email the office</a><a class="btn btn-secondary" href="sms:+15619968998">Text the office</a></div></header>
+  <nav class="site-nav" aria-label="Insurance services"><a href="./">Home</a><a href="auto-insurance.html">Auto insurance</a><a href="commercial-auto-insurance.html" aria-current="page">Commercial auto</a><a href="sr-22.html">SR-22 help</a><a href="home-insurance.html">Home insurance</a><a href="renters-insurance.html">Renters insurance</a><a href="business-insurance.html">Business insurance</a><a class="nav-quote" href="#quote">Request a quote</a></nav>
+  <header class="hero"><div class="brand">ACTION INSURANCE &middot; BELLE GLADE, FL</div><h1>Your trucks work hard. Let’s talk coverage.</h1><p>We represent 20+ insurance companies and help Florida businesses explore truck and commercial auto options. Request a free, no-obligation quote from our Belle Glade team.</p><div class="actions"><a class="btn btn-primary" href="#quote">Get a free truck insurance quote</a><a class="btn btn-secondary" href="mailto:actioninsgroup@aol.com?subject=Insurance%20quote%20request">Email the office</a><a class="btn btn-secondary" href="sms:+15619968998">Text the office</a></div></header>
+  <section class="service-quote" id="quote" aria-labelledby="service-quote-title">
+    <div class="card">
+      <h2 id="service-quote-title">Request a free truck or commercial auto quote</h2>
+      <p class="sub">For Florida owner-operators, work vehicles and trucking businesses. Share your contact details so our team can discuss your vehicle use and coverage needs.</p>
+      <form action="https://action-insurance-cloud.oakenbug2.chatgpt.site/quote-request" method="POST" aria-labelledby="service-quote-title">
+        <input type="hidden" name="Quote Form Version" value="2026-12-22-quick">
+        <input type="hidden" name="Preferred Contact Method" value="Email">
+        <input type="hidden" id="service-campaign-source" name="Campaign Source" value="Website / commercial-auto-insurance">
+        <input type="hidden" name="Insurance Needed" value="Truck / Commercial Auto Insurance">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <div class="service-quote-fields">
+          <label class="service-quote-field" for="service-name">Full name *<input id="service-name" name="Full Name" type="text" autocomplete="name" maxlength="200" required></label>
+          <label class="service-quote-field" for="service-email">Email address *<input id="service-email" name="Email" type="email" autocomplete="email" maxlength="254" required></label>
+          <label class="service-quote-field" for="service-zip">Florida ZIP code *<input id="service-zip" name="ZIP Code" inputmode="numeric" pattern="[0-9]{5}(-[0-9]{4})?" autocomplete="postal-code" required></label>
+        </div>
+        <label class="service-quote-consent"><input type="checkbox" name="Contact Consent" value="Yes" required><span>I agree that Action Insurance may contact me by email about my insurance quote request.</span></label>
+        <button class="service-quote-submit" type="submit">Request my free quote</button>
+        <p class="quote-note">Your request is free and does not bind coverage. Prefer text or want to provide more information now? <a href="./?coverage=Truck%20%2F%20Commercial%20Auto%20Insurance&amp;utm_source=website&amp;utm_campaign=commercial-auto-insurance#quote">Use the detailed quote form.</a> <a href="cotizacion-en-espanol.html#quote" lang="es">Solicita una cotización en español.</a></p>
+      </form>
+    </div>
+  </section>
+  <script>
+    const quoteParams = new URLSearchParams(location.search);
+    const sourceName = (quoteParams.get('utm_source') || 'Website').replace(/[^a-zA-Z0-9 ._-]/g, '').slice(0, 70) || 'Website';
+    const sourceCampaign = (quoteParams.get('utm_campaign') || 'commercial-auto-insurance').replace(/[^a-zA-Z0-9 ._-]/g, '').slice(0, 70) || 'commercial-auto-insurance';
+    document.getElementById('service-campaign-source').value = sourceName + ' / ' + sourceCampaign + ' / commercial-auto-insurance';
+  </script>
+
   <section aria-labelledby="commercial-auto-quote"><h2 id="commercial-auto-quote">What to share about a work vehicle</h2><p class="sub">A vehicle used for business may need a different quote discussion from a personal car. Tell the office how the vehicle is used and ask what options are available.</p><div class="grid">
     <article class="card"><h3>Vehicle and driver details</h3><p>Have the ZIP code, vehicle details and VIN, number of vehicles, and information about the drivers ready. The office or insurer can tell you what additional details are needed for your request.</p></article>
     <article class="card"><h3>Business use</h3><p>Describe the business, the work the vehicle supports and how it is used. Clear details help distinguish a work-vehicle question from a personal auto quote request.</p></article>
