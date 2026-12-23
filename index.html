@@ -21,6 +21,7 @@
 @media(max-width:720px){.mobile-call .button{padding:10px 8px;font-size:10px}}
 .quote-forms{display:grid;gap:18px;min-width:0}
 </style>
+  <script defer src="marketing.js?v=20261223"></script>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
@@ -437,9 +438,6 @@
       if ([...quickCoverageSelect.options].some(option => option.value === requestedCoverage)) quickCoverageSelect.value = requestedCoverage;
       updateCoverageFields();
     }));
-    const campaignSource = [params.get('utm_source'), params.get('utm_campaign')].filter(Boolean).join(' / ').slice(0, 200) || 'Website';
-    document.getElementById('campaign-source').value = campaignSource;
-    document.getElementById('quick-campaign-source').value = campaignSource;
     document.getElementById('quickQuoteForm').addEventListener('submit', function() {
       document.getElementById('quickQuoteStatus').textContent = 'Saving your request securely with Action Insurance...';
     });
