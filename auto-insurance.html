@@ -10,8 +10,36 @@
   <link rel="stylesheet" href="services.css">
 </head>
 <body><a class="skip-link" href="#main-content">Skip to main content</a><main class="wrap" id="main-content" tabindex="-1">
-  <nav class="site-nav" aria-label="Insurance services"><a href="./">Home</a><a href="auto-insurance.html" aria-current="page">Auto insurance</a><a href="commercial-auto-insurance.html">Commercial auto</a><a href="sr-22.html">SR-22 help</a><a href="home-insurance.html">Home insurance</a><a href="renters-insurance.html">Renters insurance</a><a href="business-insurance.html">Business insurance</a><a class="nav-quote" href="./?coverage=Auto%20Insurance&amp;utm_source=website&amp;utm_campaign=auto-insurance#quote">Request a quote</a></nav>
-  <header class="hero"><div class="brand">ACTION INSURANCE &middot; BELLE GLADE, FL</div><h1>Florida auto insurance quotes for your next car or renewal.</h1><p>We represent 20+ insurance companies and help Florida drivers explore coverage options. Request a free, no-obligation quote and talk to our Belle Glade team about your next step.</p><div class="actions"><a class="btn btn-primary" href="./?coverage=Auto%20Insurance&amp;utm_source=website&amp;utm_campaign=auto-insurance#quote">Request a free auto quote</a><a class="btn btn-secondary" href="mailto:actioninsgroup@aol.com?subject=Insurance%20quote%20request">Email the office</a><a class="btn btn-secondary" href="sms:+15619968998">Text the office</a></div></header>
+  <nav class="site-nav" aria-label="Insurance services"><a href="./">Home</a><a href="auto-insurance.html" aria-current="page">Auto insurance</a><a href="commercial-auto-insurance.html">Commercial auto</a><a href="sr-22.html">SR-22 help</a><a href="home-insurance.html">Home insurance</a><a href="renters-insurance.html">Renters insurance</a><a href="business-insurance.html">Business insurance</a><a class="nav-quote" href="#quote">Request a quote</a></nav>
+  <header class="hero"><div class="brand">ACTION INSURANCE &middot; BELLE GLADE, FL</div><h1>Florida auto insurance quotes for your next car or renewal.</h1><p>We represent 20+ insurance companies and help Florida drivers explore coverage options. Request a free, no-obligation quote and talk to our Belle Glade team about your next step.</p><div class="actions"><a class="btn btn-primary" href="#quote">Request a free auto quote</a><a class="btn btn-secondary" href="mailto:actioninsgroup@aol.com?subject=Insurance%20quote%20request">Email the office</a><a class="btn btn-secondary" href="sms:+15619968998">Text the office</a></div></header>
+  <section class="service-quote" id="quote" aria-labelledby="service-quote-title">
+    <div class="card">
+      <h2 id="service-quote-title">Get a free auto insurance quote</h2>
+      <p class="sub">Buying a car, comparing your current policy, or approaching renewal? Tell us how to reach you and our Belle Glade team can help you explore Florida auto coverage.</p>
+      <form action="https://action-insurance-cloud.oakenbug2.chatgpt.site/quote-request" method="POST" aria-labelledby="service-quote-title">
+        <input type="hidden" name="Quote Form Version" value="2026-12-22-quick">
+        <input type="hidden" name="Preferred Contact Method" value="Email">
+        <input type="hidden" id="service-campaign-source" name="Campaign Source" value="Website / auto-insurance">
+        <input type="hidden" name="Insurance Needed" value="Auto Insurance">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <div class="service-quote-fields">
+          <label class="service-quote-field" for="service-name">Full name *<input id="service-name" name="Full Name" type="text" autocomplete="name" maxlength="200" required></label>
+          <label class="service-quote-field" for="service-email">Email address *<input id="service-email" name="Email" type="email" autocomplete="email" maxlength="254" required></label>
+          <label class="service-quote-field" for="service-zip">Florida ZIP code *<input id="service-zip" name="ZIP Code" inputmode="numeric" pattern="[0-9]{5}(-[0-9]{4})?" autocomplete="postal-code" required></label>
+        </div>
+        <label class="service-quote-consent"><input type="checkbox" name="Contact Consent" value="Yes" required><span>I agree that Action Insurance may contact me by email about my insurance quote request.</span></label>
+        <button class="service-quote-submit" type="submit">Request my free quote</button>
+        <p class="quote-note">Your request is free and does not bind coverage. Prefer text or want to provide more information now? <a href="./?coverage=Auto%20Insurance&amp;utm_source=website&amp;utm_campaign=auto-insurance#quote">Use the detailed quote form.</a> <a href="cotizacion-en-espanol.html#quote" lang="es">Solicita una cotización en español.</a></p>
+      </form>
+    </div>
+  </section>
+  <script>
+    const quoteParams = new URLSearchParams(location.search);
+    const sourceName = (quoteParams.get('utm_source') || 'Website').replace(/[^a-zA-Z0-9 ._-]/g, '').slice(0, 70) || 'Website';
+    const sourceCampaign = (quoteParams.get('utm_campaign') || 'auto-insurance').replace(/[^a-zA-Z0-9 ._-]/g, '').slice(0, 70) || 'auto-insurance';
+    document.getElementById('service-campaign-source').value = sourceName + ' / ' + sourceCampaign + ' / auto-insurance';
+  </script>
+
   <section aria-labelledby="quote-prep"><h2 id="quote-prep">What to prepare for an auto quote</h2><p class="sub">Options, eligibility and rates depend on the insurer and applicant. These details can help the office understand your request.</p><div class="grid">
     <article class="card"><h3>Your vehicle</h3><p>Have the vehicle details, VIN and ZIP code ready. If you are buying a vehicle or changing a policy, describe what you need and when you hope the change will begin. Ask the insurer or agent to confirm the effective date.</p></article>
     <article class="card"><h3>Drivers and vehicles</h3><p>Be ready to share who will drive and how many vehicles you want to discuss. The detailed quote form collects your driver and vehicle information, including the number of vehicles and a VIN for each vehicle.</p></article>
