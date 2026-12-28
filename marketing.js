@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const pageNames = {
-    '': 'home', 'index.html': 'home', 'auto-insurance.html': 'auto',
+    '': 'home', 'index.html': 'home', 'auto-insurance.html': 'auto', 'car-buyer-insurance.html': 'auto',
     'commercial-auto-insurance.html': 'commercial-auto',
     'business-insurance.html': 'business', 'cotizacion-en-espanol.html': 'spanish',
     'referral-resources.html': 'referrals'
@@ -36,7 +36,7 @@
       channel = prior.channel;
     }
   } catch {}
-  const pageLabel = page === 'home' ? 'quote' : page;
+  const pageLabel = filename === 'car-buyer-insurance.html' ? 'car-buyer' : page === 'home' ? 'quote' : page;
   const detail = safeLabel((attributedCampaign ? pageLabel+'-'+attributedCampaign : pageLabel).slice(0,60)) || pageLabel;
   const attribution = attributedSource + ' / ' + detail;
   document.querySelectorAll('input[name="Campaign Source"]').forEach(input => { input.value = attribution; });
